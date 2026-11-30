@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chem-spectra-qc-ml"
+version = "0.1.0"
+description = "Chemometrics spectral preprocessing (Savitzky-Golay, baseline removal, SNV), PCA, and unseen-batch FTIR/XRD quality-control classification ablation in pure NumPy."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+    {name = "Alejandro Montejo de Luna"}
+]
+dependencies = [
+    "numpy>=2.0.0",
+    "matplotlib>=3.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[project.scripts]
+chem-spectra-qc = "chem_spectra_qc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
