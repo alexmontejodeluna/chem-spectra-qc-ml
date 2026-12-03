@@ -11,7 +11,7 @@ In analytical chemistry and pharmaceutical/industrial QC, feeding raw spectra di
 ## Quickstart (Run Locally in 30 Seconds)
 
 ```bash
-git clone https://github.com/xx636xx/chem-spectra-qc-ml.git
+git clone https://github.com/alexmontejodeluna/chem-spectra-qc-ml.git
 cd chem-spectra-qc-ml
 
 python -m venv .venv
